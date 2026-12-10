@@ -17,3 +17,4 @@ A transient shaper (VST3): raises or lowers the **attack** and the **sustain** s
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
 - The source code is not published.
+- Native AAX for Pro Tools is planned.
