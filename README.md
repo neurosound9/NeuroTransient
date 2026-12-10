@@ -13,11 +13,6 @@ A transient shaper (VST3): raises or lowers the **attack** and the **sustain** s
 - 1 ms lookahead, reported to the host. Below -75 dBFS nothing is touched, so SUSTAIN does not raise the noise.
 - Level and gain-change displays. Resizable window. There is also a small hidden surprise.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroTransient-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroTransient.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
