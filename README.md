@@ -1,6 +1,6 @@
 # NeuroTransient
 
-A transient shaper (VST3): raises or lowers the **attack** and the **sustain** separately. Free, non-commercial, part of the Neuro plugin family.
+A transient shaper (VST3): raises or lowers the **attack** and the **sustain** separately. Part of the Neuro Audio plugin family.
 
 ![NeuroTransient](NeuroTransient-screenshot.png)
 
@@ -23,7 +23,3 @@ Unzip it and copy `NeuroTransient.vst3` to `C:\Program Files\Common Files\VST3\`
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
 - Native AAX for Pro Tools is not available yet (it needs Avid developer signing).
 - The source code is not published.
-
-## License
-
-Free to use for personal and professional audio work, with no warranty. See [LICENSE.txt](LICENSE.txt). Built with JUCE and the VST3 SDK.
